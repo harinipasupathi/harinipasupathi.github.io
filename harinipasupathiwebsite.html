@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harini Pasupathi</title>
+<meta name="claude:search" content="Portfolio website of Harini Pasupathi. It presents projects in computer vision and edge AI, education, skills, certifications and experience, with a detection-box design around the name. An online resume or CV page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f6;--card:#fff;--ink:#141b3c;--mute:#525a77;--line:#c9cfdf;--box:#3b42e0;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f142b;--card:#181f3d;--ink:#eef0fb;--mute:#aab1d0;--line:#333c66;--box:#a5adff;--on:#0f142b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f142b;--card:#181f3d;--ink:#eef0fb;--mute:#aab1d0;--line:#333c66;--box:#a5adff;--on:#0f142b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main,nav,footer{max-width:62rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,11vw,7rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:2rem;font-weight:800;margin-bottom:1.5rem}
+h3{font-size:1.3rem;font-weight:500}
+a{color:var(--box)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--box);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-top:1.25rem}
+nav a{text-decoration:none;color:var(--ink);font-weight:600}
+header{padding:5rem 0 4rem}
+.detect{position:relative;display:inline-block;border:3px solid var(--box);padding:1rem 1.5rem 1.5rem;margin-top:2rem}
+.detect span{position:absolute;left:-3px;bottom:100%;background:var(--box);color:var(--on);padding:.15rem .7rem;font-weight:600}
+.detect::before,.detect::after{content:"";position:absolute;width:12px;height:12px;background:var(--box);right:-7px}
+.detect::before{top:-7px}.detect::after{bottom:-7px}
+header p{max-width:36rem;font-size:1.2rem;margin:2rem 0 1.5rem}
+.btn{display:inline-block;padding:.65rem 1.2rem;border:2px solid var(--box);text-decoration:none;font-weight:600;margin:0 .5rem .5rem 0}
+.btn.fill{background:var(--box);color:var(--on)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+.feature{background:var(--card);border:3px solid var(--box);padding:2rem;margin-bottom:2rem}
+.feature h3{font-size:2rem;font-weight:800}
+.score{font:800 clamp(3rem,9vw,5rem)/1 "Bricolage Grotesque",sans-serif;color:var(--box);margin:1.25rem 0 .25rem}
+ul{padding-left:1.1rem;margin-top:.75rem}
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+summary{cursor:pointer}
+summary h3{display:inline}
+.mute{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem 2.5rem}
+footer{padding-top:3rem;padding-bottom:3rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><a href="#work">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<main>
+<header>
+<div class="detect"><h1>Harini<br>Pasupathi</h1></div>
+<p>I build efficient machine learning, computer vision and edge AI systems that work in the real world, including offline on small devices. I’m currently studying for an MSc in AI and Machine Learning at the University of Birmingham in Dubai.</p>
+<a class="btn fill" href="mailto:pasupathiharini5224@gmail.com">Email me</a><a class="btn" href="https://github.com/harinipasupathi" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/harini-pasupathi-462619320/" target="_blank" rel="noopener">LinkedIn</a>
+</header>
+
+<section id="work">
+<h2>Projects</h2>
+<article class="feature">
+<p><strong>Working on now</strong></p>
+<h3>AI-integrated embedded systems simulator</h3>
+<p class="mute">Embedded Systems Simulation and AI Integration Developer. Independent project in MATLAB.</p>
+<p style="margin-top:1rem">A simulated onboard computer, similar to those used in CubeSat missions, that needs no physical hardware. I’m handling the system architecture, MATLAB implementation, simulation logic and AI integration.</p>
+<h4 style="margin-top:1.25rem">Done so far</h4>
+<ul>
+<li>Designed the MATLAB-based embedded system simulation.</li>
+<li>Developed simulated temperature, voltage and current telemetry.</li>
+<li>Implemented finite state machine logic for operating modes.</li>
+</ul>
+<h4 style="margin-top:1.25rem">In progress</h4>
+<ul>
+<li>Automated fault detection and system response.</li>
+<li>LLM API integration for telemetry analysis, natural-language queries and fault explanations.</li>
+<li>A MATLAB dashboard for telemetry visualisation and monitoring.</li>
+<li>Testing and validation under simulated fault conditions.</li>
+</ul>
+</article>
+<article class="feature">
+<h3>EDGE-VIEW: smart eyewear for visually impaired users</h3>
+<p class="mute">January to May 2025. YOLOv8-Nano on Raspberry Pi 5.</p>
+<p class="score">96.75%</p>
+<p>accuracy in Indian currency recognition, with low-latency inference on the device for privacy and offline use.</p>
+<ul>
+<li>Real-time object detection in a lightweight wearable.</li>
+<li>GPS tracking with a Firebase backend, so caretakers can check the user’s safety and location on the web.</li>
+<li>Power-efficient mode selection and Bluetooth audio feedback.</li>
+<li>Manuscript under review (submitted 2026): “EDGE-VIEW: Low-Power Edge-AI Smart Eyewear for Visually Impaired Users”.</li>
+</ul>
+</article>
+<article class="feature">
+<h3>Vegetation Classification using LW-AerialSegNet (UAV Imagery)</h3>
+<p class="mute">Jan 2024 – May 2024</p>
+<ul><li>Designed LW-AerialSegNet, a lightweight segmentation model using depth-wise separable convolutions and dense connectivity.</li><li>Applied to Urban Drone Dataset (UDD) for land cover classification and environmental surveillance.</li><li>Achieved high segmentation accuracy with reduced computational cost, enabling deployment on IoT edge devices.</li><li>Applications include precision agriculture, smart cities, and UAV-based monitoring.</li></ul>
+</article>
+<article class="feature">
+<h3>Smart Window Automation System</h3>
+<p class="mute">Aug 2024 – Oct 2024</p>
+<ul><li>Built an IoT-based automation solution using ESP32 microcontroller with BME280 (temperature/humidity) and BH1750 (light intensity) sensors.</li><li>Integrated with a React + Firebase interface for real-time monitoring and dynamic window adjustments.</li><li>Enhanced energy efficiency and occupant comfort in smart building environments.</li></ul>
+</article>
+<article class="feature">
+<h3>Health Management System (Oracle APEX, SQL)</h3>
+<p class="mute">Aug 2024 – Oct 2024</p>
+<ul><li>Developed a web-based healthcare system supporting patient management, appointment scheduling, billing, and records management.</li><li>Implemented role-based access control and analytics dashboards for administrators.</li><li>Improved data security and scalability, aligning with healthcare regulatory requirements.</li></ul>
+</article>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="grid">
+<div><h3>MSc Artificial Intelligence and Machine Learning</h3><p>University of Birmingham, Dubai. Current.</p><p class="mute">Machine learning, mathematical foundations of AI/ML, computer vision, natural language processing, neural computation.</p></div>
+<div><h3>B.Tech Computer Science Engineering (IoT and Automation)</h3><p>SASTRA University, Tamil Nadu. 2021 to 2025.</p><p>CGPA 7.76/10, final semester 9.6/10.</p><p class="mute">Machine learning, deep learning, computer vision, IoT systems, data structures and algorithms, databases.</p></div>
+</div>
+<p style="margin-top:1.5rem">Scored above 90% in both 10th and 12th board exams. Technical projects showcased at DAKSH, SASTRA’s tech fest.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div><h3>Machine learning</h3><p>YOLOv8, TensorFlow, PyTorch, deep learning, model evaluation</p></div>
+<div><h3>Computer vision</h3><p>Object detection, currency recognition, image segmentation, UAV imagery</p></div>
+<div><h3>Edge AI and IoT</h3><p>Raspberry Pi 5, ESP32, on-device inference, Firebase, GPS, Bluetooth audio</p></div>
+<div><h3>Programming</h3><p>Python, C/C++, Java, SQL</p></div>
+<div><h3>Tools</h3><p>MATLAB, React, HTML, Oracle APEX</p></div>
+<div><h3>Research interests</h3><p>Computer vision, lightweight deep learning, edge AI, assistive technology, AI-enabled IoT</p></div>
+</div>
+<h3 style="margin:2.5rem 0 .5rem">Certifications</h3>
+<ul>
+<li>The Agentic AI Engineering Masterclass 2026, Udemy</li>
+<li>The Data Science Course: Complete Data Science Bootcamp 2026, Udemy</li>
+<li>Practical Quantum Computing with IBM Qiskit, Udemy</li>
+<li>MATLAB Fundamentals, MathWorks</li>
+<li>Frontend Development (HTML, Web Design), Great Learning</li>
+</ul>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="grid">
+<div><h3>Marketing team, DAKSH</h3><p class="mute">June 2022 to June 2024</p><p>Secured sponsorships and corporate partnerships for technical events, and coordinated outreach with internal teams.</p></div>
+<div><h3>Community volunteer, NSS</h3><p class="mute">October 2021 to June 2022</p><p>Took part in campus and community service initiatives that promoted teamwork and student engagement.</p></div>
+</div>
+</section>
+</main>
+<footer id="contact"><h2>Get in touch</h2><p><a href="mailto:pasupathiharini5224@gmail.com">pasupathiharini5224@gmail.com</a></p></footer>
+</body>
+</html>
